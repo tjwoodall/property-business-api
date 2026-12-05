@@ -880,6 +880,7 @@ paths:
               Consolidated Expenses request for TY 2024-25:
                 value:
                   $ref: ./examples/uk_property_period_summary_create/def2/consolidated_request.json
+        required: true
       responses:
         "201":
           description: Success
@@ -2018,6 +2019,7 @@ paths:
               Consolidated Expenses request for TY 2024-25:
                 value:
                   $ref: ./examples/foreign_property_period_summary_create/def2/consolidated_request.json
+        required: true
       responses:
         "201":
           description: Success
@@ -3157,6 +3159,7 @@ paths:
               description: Update Foreign Property Details
             example:
               $ref: ./examples/foreign_property_details_update/def1/request.json
+        required: true
       responses:
         "204":
           description: No Content
