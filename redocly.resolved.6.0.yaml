@@ -2131,12 +2131,12 @@ paths:
                     message: The value must be between 0 and 99999999999.99
                 FORMAT_DATE:
                   description: The supplied date format is not valid.
-                  value: &ref_59
+                  value: &ref_57
                     code: FORMAT_DATE
                     message: The supplied date format is not valid
                 FORMAT_STRING:
                   description: One or more strings have been added with the incorrect format.
-                  value: &ref_60
+                  value: &ref_58
                     code: FORMAT_STRING
                     message: The supplied string format is not valid
                 RULE_INCORRECT_OR_EMPTY_BODY_SUBMITTED:
@@ -2147,12 +2147,12 @@ paths:
                 RULE_BOTH_ALLOWANCES_SUPPLIED:
                   description: |
                     Both allowances and property income allowance must not be present at the same time.
-                  value: &ref_61
+                  value: &ref_59
                     code: RULE_BOTH_ALLOWANCES_SUPPLIED
                     message: Both allowances and property allowances must not be present at the same time
                 RULE_BUILDING_NAME_NUMBER:
                   description: One of building name or number must be supplied.
-                  value: &ref_62
+                  value: &ref_60
                     code: RULE_BUILDING_NAME_NUMBER
                     message: Postcode must be supplied along with at least one of name or number
                 RULE_TAX_YEAR_RANGE_INVALID:
@@ -2167,7 +2167,7 @@ paths:
                   value: *ref_16
                 RULE_PROPERTY_INCOME_ALLOWANCE:
                   description: The propertyIncomeAllowance cannot be submitted if privateUseAdjustment is supplied.
-                  value: &ref_65
+                  value: &ref_63
                     code: RULE_PROPERTY_INCOME_ALLOWANCE
                     message: The propertyIncomeAllowance cannot be submitted if privateUseAdjustment is supplied
                 RULE_INCORRECT_GOV_TEST_SCENARIO:
@@ -5063,10 +5063,10 @@ paths:
               examples:
                 Full expenses response for TY 2025-26 and after:
                   value:
-                    $ref: ./examples/uk_property_cumulative_summary_retrieve/def1/response.json
+                    $ref: ./examples/uk_property_cumulative_summary_retrieve/response.json
                 Consolidated expenses response for TY 2025-26 and after:
                   value:
-                    $ref: ./examples/uk_property_cumulative_summary_retrieve/def1/consolidated_response.json
+                    $ref: ./examples/uk_property_cumulative_summary_retrieve/consolidated_response.json
         '400':
           description: Bad request
           headers:
@@ -5445,10 +5445,10 @@ paths:
             examples:
               Full expenses request for TY 2025-26 and after:
                 value:
-                  $ref: ./examples/uk_property_cumulative_summary_create_and_amend/def1/request.json
+                  $ref: ./examples/uk_property_cumulative_summary_create_and_amend/request.json
               Consolidated expenses request for TY 2025-26 and after:
                 value:
-                  $ref: ./examples/uk_property_cumulative_summary_create_and_amend/def1/consolidated_request.json
+                  $ref: ./examples/uk_property_cumulative_summary_create_and_amend/consolidated_request.json
       responses:
         '204':
           description: Success(No Content)
@@ -5562,38 +5562,38 @@ paths:
                   value: *ref_17
                 RULE_ADVANCE_SUBMISSION_REQUIRES_PERIOD_END_DATE:
                   description: To submit in advance, submission end date must be the end of the period.
-                  value: &ref_50
+                  value: &ref_48
                     code: RULE_ADVANCE_SUBMISSION_REQUIRES_PERIOD_END_DATE
                     message: For advance submission, end date must be the end of the period
                 RULE_SUBMISSION_END_DATE_CANNOT_MOVE_BACKWARDS:
                   description: Submission end date cannot be earlier than existing submission.
-                  value: &ref_51
+                  value: &ref_49
                     code: RULE_SUBMISSION_END_DATE_CANNOT_MOVE_BACKWARDS
                     message: Submission end date cannot be earlier than existing submission
                 RULE_START_DATE_NOT_ALIGNED_WITH_REPORTING_TYPE:
                   description: |
                     Start date does not align with the reporting type: must start at either the 6th or the 1st of the month.
-                  value: &ref_52
+                  value: &ref_50
                     code: RULE_START_DATE_NOT_ALIGNED_WITH_REPORTING_TYPE
                     message: Start date does not align with the reporting type
                 RULE_START_DATE_NOT_ALIGNED_TO_COMMENCEMENT_DATE:
                   description: Start date does not align with the commencement date.
-                  value: &ref_53
+                  value: &ref_51
                     code: RULE_START_DATE_NOT_ALIGNED_TO_COMMENCEMENT_DATE
                     message: Start date does not align with the commencement date
                 RULE_END_DATE_NOT_ALIGNED_WITH_REPORTING_TYPE:
                   description: End date does not align wiih the reporting type.
-                  value: &ref_54
+                  value: &ref_52
                     code: RULE_END_DATE_NOT_ALIGNED_WITH_REPORTING_TYPE
                     message: End date does not align with the reporting type
                 RULE_MISSING_SUBMISSION_DATES:
                   description: Submission start/end date not provided.
-                  value: &ref_55
+                  value: &ref_53
                     code: RULE_MISSING_SUBMISSION_DATES
                     message: Submission start/end date not provided
                 RULE_START_AND_END_DATE_NOT_ALLOWED:
                   description: Start/end date not accepted for annual/latent submission.
-                  value: &ref_56
+                  value: &ref_54
                     code: RULE_START_AND_END_DATE_NOT_ALLOWED
                     message: Start/end date not accepted for annual/latent submission
                 RULE_OUTSIDE_AMENDMENT_WINDOW:
@@ -5601,7 +5601,7 @@ paths:
                   value: *ref_33
                 RULE_EARLY_DATA_SUBMISSION_NOT_ACCEPTED:
                   description: Cannot submit data more than 10 days before end of period.
-                  value: &ref_57
+                  value: &ref_55
                     code: RULE_EARLY_DATA_SUBMISSION_NOT_ACCEPTED
                     message: Cannot submit data more than 10 days before end of period
         '403':
@@ -5850,7 +5850,7 @@ paths:
               property-allowance-request:
                 description: Property Allowance request given any tax year
                 value:
-                  $ref: ./examples/historic_uk_fhl_annual_submission_create_and_amend/def1/request.json
+                  $ref: ./examples/historic_uk_fhl_annual_submission_create_and_amend/request.json
       responses:
         '200':
           description: Success
@@ -6214,7 +6214,7 @@ paths:
                 example:
                   description: Example Response given any tax year
                   value:
-                    $ref: ./examples/historic_uk_fhl_annual_submission_retrieve/def1/response.json
+                    $ref: ./examples/historic_uk_fhl_annual_submission_retrieve/response.json
         '400':
           description: Bad request
           headers:
@@ -6753,7 +6753,7 @@ paths:
               property-allowance-request:
                 description: Property Allowance request given any tax year
                 value:
-                  $ref: ./examples/historic_uk_non_fhl_annual_submission_create_and_amend/def1/request.json
+                  $ref: ./examples/historic_uk_non_fhl_annual_submission_create_and_amend/request.json
       responses:
         '200':
           description: Success
@@ -7124,7 +7124,7 @@ paths:
                 example:
                   description: Example response given any tax year
                   value:
-                    $ref: ./examples/historic_uk_non_fhl_annual_submission_retrieve/def1/response.json
+                    $ref: ./examples/historic_uk_non_fhl_annual_submission_retrieve/response.json
         '400':
           description: Bad request
           headers:
@@ -7616,7 +7616,7 @@ paths:
                 example-1:
                   description: Default Example given any tax year
                   value:
-                    $ref: ./examples/historic_uk_fhl_period_summary_list/def1/response.json
+                    $ref: ./examples/historic_uk_fhl_period_summary_list/response.json
         '400':
           description: Bad request
           headers:
@@ -7886,11 +7886,11 @@ paths:
               full-expense-request:
                 description: Full Expenses request given any tax year
                 value:
-                  $ref: ./examples/historic_uk_fhl_period_summary_create/def1/request.json
+                  $ref: ./examples/historic_uk_fhl_period_summary_create/request.json
               consolidated-expense-request:
                 description: Consolidated Expenses request given any tax year
                 value:
-                  $ref: ./examples/historic_uk_fhl_period_summary_create/def1/consolidated_request.json
+                  $ref: ./examples/historic_uk_fhl_period_summary_create/consolidated_request.json
       responses:
         '201':
           description: Success
@@ -7944,7 +7944,7 @@ paths:
                 example-response:
                   description: Example Response
                   value:
-                    $ref: ./examples/historic_uk_fhl_period_summary_create/def1/response.json
+                    $ref: ./examples/historic_uk_fhl_period_summary_create/response.json
         '400':
           description: Bad request
           headers:
@@ -8316,11 +8316,11 @@ paths:
               full-expenses-request:
                 description: Full Expenses request given any tax year
                 value:
-                  $ref: ./examples/historic_uk_fhl_period_summary_amend/def1/request.json
+                  $ref: ./examples/historic_uk_fhl_period_summary_amend/request.json
               consolidated-expenses-request:
                 description: Consolidated Expenses request given any tax year
                 value:
-                  $ref: ./examples/historic_uk_fhl_period_summary_amend/def1/consolidated_request.json
+                  $ref: ./examples/historic_uk_fhl_period_summary_amend/consolidated_request.json
       responses:
         '200':
           description: Success
@@ -8732,11 +8732,11 @@ paths:
                 all-other-response:
                   description: Full Expenditure response given any tax year
                   value:
-                    $ref: ./examples/historic_uk_fhl_period_summary_retrieve/def1/response.json
+                    $ref: ./examples/historic_uk_fhl_period_summary_retrieve/response.json
                 property-allowance-response:
                   description: Consolidated Expenditure response given any tax year
                   value:
-                    $ref: ./examples/historic_uk_fhl_period_summary_retrieve/def1/consolidated_response.json
+                    $ref: ./examples/historic_uk_fhl_period_summary_retrieve/consolidated_response.json
         '400':
           description: Bad request
           headers:
@@ -9001,7 +9001,7 @@ paths:
                 example-1:
                   description: Default Example given any tax year
                   value:
-                    $ref: ./examples/historic_uk_non_fhl_period_summary_list/def1/response.json
+                    $ref: ./examples/historic_uk_non_fhl_period_summary_list/response.json
         '400':
           description: Bad request
           headers:
@@ -9156,7 +9156,7 @@ paths:
               $schema: https://json-schema.org/draft/2019-09/schema
               type: object
               title: Given any tax year
-              properties: &ref_42
+              properties:
                 fromDate:
                   description: The first day that the income and expenses period summary covers. Must conform to the format YYYY-MM-DD (Our systems only accept dates between 1900-01-01 and 2100-01-01)
                   type: string
@@ -9334,18 +9334,18 @@ paths:
                           maximum: 99999999999.99
                           multipleOf: 0.01
                           example: 5000.99
-              required: &ref_43
+              required:
                 - fromDate
                 - toDate
             examples:
               full-income-expenses-request:
                 description: Full income and expenses request given any tax year
                 value:
-                  $ref: ./examples/historic_uk_non_fhl_period_summary_create/def1/request.json
+                  $ref: ./examples/historic_uk_non_fhl_period_summary_create/request.json
               consolidated-income-expenses-request:
                 description: Consolidated income and expenses request given any tax year
                 value:
-                  $ref: ./examples/historic_uk_non_fhl_period_summary_create/def1/consolidated_request.json
+                  $ref: ./examples/historic_uk_non_fhl_period_summary_create/consolidated_request.json
       responses:
         '200':
           description: Success
@@ -9396,7 +9396,7 @@ paths:
                 example-response:
                   description: Example Response given any tax year
                   value:
-                    $ref: ./examples/historic_uk_non_fhl_period_summary_create/def1/response.json
+                    $ref: ./examples/historic_uk_non_fhl_period_summary_create/response.json
         '400':
           description: Bad request
           headers:
@@ -9838,11 +9838,11 @@ paths:
                 full-response:
                   description: Example response given any tax year
                   value:
-                    $ref: ./examples/historic_uk_non_fhl_period_summary_retrieve/def1/response.json
+                    $ref: ./examples/historic_uk_non_fhl_period_summary_retrieve/response.json
                 consolidated-response:
                   description: Consolidated response given any tax year
                   value:
-                    $ref: ./examples/historic_uk_non_fhl_period_summary_retrieve/def1/consolidated_response.json
+                    $ref: ./examples/historic_uk_non_fhl_period_summary_retrieve/consolidated_response.json
         '400':
           description: Bad request
           headers:
@@ -10045,19 +10045,185 @@ paths:
           application/json:
             schema:
               $schema: https://json-schema.org/draft/2019-09/schema
-              type: object
               title: Given any tax year
-              properties: *ref_42
-              required: *ref_43
+              type: object
+              properties:
+                income:
+                  description: Object containing the details about income
+                  type: object
+                  properties:
+                    periodAmount:
+                      description: |-
+                        Total rents from property, ground rents and rent charges but not rent-a-room.
+                        The value must be between 0 and 99999999999.99 up to 2 decimal places.
+                      type: number
+                      minimum: 0
+                      maximum: 99999999999.99
+                      multipleOf: 0.01
+                      example: 5000.99
+                    premiumsOfLeaseGrant:
+                      description: |-
+                        Premiums received for the grant of a lease and other lump sums to possess a property.
+                        The value must be between 0 and 99999999999.99 up to 2 decimal places.
+                      type: number
+                      minimum: 0
+                      maximum: 99999999999.99
+                      multipleOf: 0.01
+                      example: 5000.99
+                    reversePremiums:
+                      description: |-
+                        Amount paid by a landlord or outgoing tenant to induce a new tenant to enter into a leasehold agreement.
+                        The value must be between 0 and 99999999999.99 up to 2 decimal places.
+                      type: number
+                      minimum: 0
+                      maximum: 99999999999.99
+                      multipleOf: 0.01
+                      example: 5000.99
+                    otherIncome:
+                      description: |-
+                        Other income from property, such as rent charges and ground rents, income from letting others tip waste on your land, and income for the use of a caravan or houseboat at a fixed location.
+                        The value must be between 0 and 99999999999.99 up to 2 decimal places.
+                      type: number
+                      minimum: 0
+                      maximum: 99999999999.99
+                      multipleOf: 0.01
+                      example: 5000.99
+                    taxDeducted:
+                      description: |-
+                        Tax already deducted from the rental income.
+                        The value must be between 0 and 99999999999.99 up to 2 decimal places.
+                      type: number
+                      minimum: 0
+                      maximum: 99999999999.99
+                      multipleOf: 0.01
+                      example: 5000.99
+                    rentARoom:
+                      description: Objects holding rents received for the period
+                      type: object
+                      properties:
+                        rentsReceived:
+                          description: |-
+                            Total rents received from properties.
+                            The value must be between 0 and 99999999999.99 up to 2 decimal places.
+                          type: number
+                          minimum: 0
+                          maximum: 99999999999.99
+                          multipleOf: 0.01
+                          example: 5000.99
+                expenses:
+                  description: Object holding deductions for the period
+                  type: object
+                  properties:
+                    premisesRunningCosts:
+                      description: |-
+                        Rent, rates, insurance, ground rents and other costs.
+                        The value must be between 0 and 99999999999.99 up to 2 decimal places.
+                      type: number
+                      minimum: 0
+                      maximum: 99999999999.99
+                      multipleOf: 0.01
+                      example: 5000.99
+                    repairsAndMaintenance:
+                      type: number
+                      description: |-
+                        Property repairs and maintenance.
+                        The value must be between 0 and 99999999999.99 up to 2 decimal places.
+                      minimum: 0
+                      maximum: 99999999999.99
+                      multipleOf: 0.01
+                      example: 5000.99
+                    financialCosts:
+                      description: |-
+                        Loan interest and other financial costs.
+                        The value must be between 0 and 99999999999.99 up to 2 decimal places.
+                      type: number
+                      minimum: 0
+                      maximum: 99999999999.99
+                      multipleOf: 0.01
+                      example: 5000.99
+                    professionalFees:
+                      description: |-
+                        Legal, management and other professional fees.
+                        The value must be between 0 and 99999999999.99 up to 2 decimal places.
+                      type: number
+                      minimum: 0
+                      maximum: 99999999999.99
+                      multipleOf: 0.01
+                      example: 5000.99
+                    costOfServices:
+                      description: |-
+                        Cost of services provided, including wages.
+                        The value must be between 0 and 99999999999.99 up to 2 decimal places.
+                      type: number
+                      minimum: 0
+                      maximum: 99999999999.99
+                      multipleOf: 0.01
+                      example: 5000.99
+                    other:
+                      description: |-
+                        Other allowable property expenses.
+                        The value must be between 0 and 99999999999.99 up to 2 decimal places.
+                      type: number
+                      minimum: 0
+                      maximum: 99999999999.99
+                      multipleOf: 0.01
+                      example: 682.34
+                    consolidatedExpenses:
+                      description: |-
+                        The sum of all allowable expenses for the specified period. You can either submit a consolidatedExpenses value or individual expenses (premisesRunningCosts, repairsAndMaintenance, financialCosts, professionalFees, costOfServices, other, travelCosts, residentialFinancialCostsCarriedForward, residentialFinancialCost, rentARoom).
+                        The value must be between 0 and 99999999999.99 up to 2 decimal places.
+                      type: number
+                      minimum: 0
+                      maximum: 99999999999.99
+                      multipleOf: 0.01
+                      example: 5000.99
+                    travelCosts:
+                      description: |-
+                        Car, van and travel costs incurred in running a property business.
+                        The value must be between 0 and 99999999999.99 up to 2 decimal places.
+                      type: number
+                      minimum: 0
+                      maximum: 99999999999.99
+                      multipleOf: 0.01
+                      example: 5000.99
+                    residentialFinancialCostsCarriedForward:
+                      description: |-
+                        Amount of residential financial costs carried forward.
+                        The value must be between 0 and 99999999999.99 up to 2 decimal places.
+                      type: number
+                      minimum: 0
+                      maximum: 99999999999.99
+                      multipleOf: 0.01
+                      example: 5000.99
+                    residentialFinancialCost:
+                      description: Captures residential financial cost that can be deductible from rental income (tax relief). The value must be between 0 and 99999999999.99 up to 2 decimal places.
+                      type: number
+                      minimum: 0
+                      maximum: 99999999999.99
+                      multipleOf: 0.01
+                      example: 1000.45
+                    rentARoom:
+                      description: Object holding the amount claimed for the period
+                      type: object
+                      properties:
+                        amountClaimed:
+                          type: number
+                          description: |-
+                            The amount of UK Furnished Holiday Lettings rent claimed.
+                            The value must be between 0 and 99999999999.99 up to 2 decimal places.
+                          minimum: 0
+                          maximum: 99999999999.99
+                          multipleOf: 0.01
+                          example: 5000.99
             examples:
               full-income-expenses-request:
                 description: Full income and expenses request given any tax year
                 value:
-                  $ref: ./examples/historic_uk_non_fhl_period_summary_create/def1/request.json
+                  $ref: ./examples/historic_uk_non_fhl_period_summary_amend/request.json
               consolidated-income-expenses-request:
                 description: Consolidated income and expenses request given any tax year
                 value:
-                  $ref: ./examples/historic_uk_non_fhl_period_summary_create/def1/consolidated_request.json
+                  $ref: ./examples/historic_uk_non_fhl_period_summary_amend/consolidated_request.json
       responses:
         '200':
           description: Success
@@ -10303,7 +10469,7 @@ paths:
             The minimum tax year is 2022-23. No gaps are allowed, for example, 2022-24 is not valid.
             (The minimum tax year in Sandbox is 2021-22.)        
             Maximum tax year supported is 2024-25.
-          schema: &ref_44
+          schema: &ref_42
             type: string
             example: 2022-23
           required: true
@@ -10955,7 +11121,7 @@ paths:
                   value: *ref_22
                 FORMAT_COUNTRY_CODE:
                   description: The format of the supplied Country Code field is not valid.
-                  value: &ref_46
+                  value: &ref_44
                     code: FORMAT_COUNTRY_CODE
                     message: The provided Country code is invalid
                 RULE_TAX_YEAR_RANGE_INVALID:
@@ -10970,7 +11136,7 @@ paths:
                   value: *ref_27
                 RULE_TYPE_OF_BUSINESS_INCORRECT:
                   description: The supplied Business ID does not represent a foreign property business.
-                  value: &ref_45
+                  value: &ref_43
                     code: RULE_TYPE_OF_BUSINESS_INCORRECT
                     message: The businessId is for a different type of business
                 RULE_INCORRECT_OR_EMPTY_BODY_SUBMITTED:
@@ -10981,7 +11147,7 @@ paths:
                   value: *ref_32
                 RULE_COUNTRY_CODE:
                   description: Not a permitted ISO 3166-1 alpha-3 country code.
-                  value: &ref_48
+                  value: &ref_46
                     code: RULE_COUNTRY_CODE
                     message: The country code is not a permitted ISO 3166-1 alpha-3 country code
                 RULE_OVERLAPPING_PERIOD:
@@ -11000,7 +11166,7 @@ paths:
                   description: |
                     The same countryCode cannot be supplied for multiple properties.
                     If there are multiple properties per country the adjustments and allowances should be the total across all properties.
-                  value: &ref_47
+                  value: &ref_45
                     code: RULE_DUPLICATE_COUNTRY_CODE
                     message: You cannot supply the same country code for multiple properties
                 RULE_INCORRECT_GOV_TEST_SCENARIO:
@@ -11140,7 +11306,7 @@ paths:
             The minimum tax year is 2022-23. No gaps are allowed, for example, 2022-24 is not valid.
             (The minimum tax year in Sandbox is 2021-22.)        
             Maximum tax year supported is 2024-25.
-          schema: *ref_44
+          schema: *ref_42
           required: true
         - name: submissionId
           in: path
@@ -11913,7 +12079,7 @@ paths:
                   value: *ref_26
                 RULE_TYPE_OF_BUSINESS_INCORRECT:
                   description: The supplied Business ID does not represent a foreign property business.
-                  value: *ref_45
+                  value: *ref_43
                 RULE_INCORRECT_GOV_TEST_SCENARIO:
                   description: The request did not match any available Sandbox data. Check that the supplied Gov-Test-Scenario is correct for this endpoint version. This error will only be returned in the Sandbox environment.
                   value: *ref_17
@@ -12048,7 +12214,7 @@ paths:
             The minimum tax year is 2022-23. No gaps are allowed, for example, 2022-24 is not valid.
             (The minimum tax year in Sandbox is 2021-22.)        
             Maximum tax year supported is 2024-25.
-          schema: *ref_44
+          schema: *ref_42
           required: true
         - name: submissionId
           in: path
@@ -12636,7 +12802,7 @@ paths:
                   value: *ref_26
                 FORMAT_COUNTRY_CODE:
                   description: The format of the supplied Country Code field is not valid.
-                  value: *ref_46
+                  value: *ref_44
                 FORMAT_VALUE:
                   description: One or more values have been added with the incorrect format.
                   value: *ref_22
@@ -12652,18 +12818,18 @@ paths:
                   value: *ref_27
                 RULE_TYPE_OF_BUSINESS_INCORRECT:
                   description: The supplied Business ID does not represent a foreign property business.
-                  value: *ref_45
+                  value: *ref_43
                 RULE_DUPLICATE_COUNTRY_CODE:
                   description: |
                     The same countryCode cannot be supplied for multiple properties.
                     If there are multiple properties per country the adjustments and allowances should be the total across all properties.
-                  value: *ref_47
+                  value: *ref_45
                 RULE_INCORRECT_OR_EMPTY_BODY_SUBMITTED:
                   description: An empty or non-matching body was submitted.
                   value: *ref_23
                 RULE_COUNTRY_CODE:
                   description: Not a permitted ISO 3166-1 alpha-3 country code.
-                  value: *ref_48
+                  value: *ref_46
                 RULE_INCORRECT_GOV_TEST_SCENARIO:
                   description: The request did not match any available Sandbox data. Check that the supplied Gov-Test-Scenario is correct for this endpoint version. This error will only be returned in the Sandbox environment.
                   value: *ref_17
@@ -12802,7 +12968,7 @@ paths:
           in: query
           description: |
             A unique identifier for each foreign property.<strong> This parameter is only supported for tax years 2026-27 onwards.</strong>
-          schema: &ref_58
+          schema: &ref_56
             type: string
             format: uuid
             example: 8e8b8450-dc1b-4360-8109-7067337b42cb
@@ -13254,7 +13420,7 @@ paths:
                   value: *ref_12
                 FORMAT_PROPERTY_ID:
                   description: The format of the supplied property ID field is not valid.
-                  value: &ref_49
+                  value: &ref_47
                     code: FORMAT_PROPERTY_ID
                     message: The provided property ID is invalid
                 RULE_TAX_YEAR_RANGE_INVALID:
@@ -13267,7 +13433,7 @@ paths:
                   value: *ref_29
                 RULE_TYPE_OF_BUSINESS_INCORRECT:
                   description: The supplied Business ID does not represent a foreign property business.
-                  value: *ref_45
+                  value: *ref_43
                 RULE_INCORRECT_GOV_TEST_SCENARIO:
                   description: The request did not match any available Sandbox data. Check that the supplied Gov-Test-Scenario is correct for this endpoint version. This error will only be returned in the Sandbox environment.
                   value: *ref_17
@@ -13836,7 +14002,7 @@ paths:
                   value: *ref_12
                 FORMAT_PROPERTY_ID:
                   description: The format of the supplied property ID field is not valid.
-                  value: *ref_49
+                  value: *ref_47
                 RULE_TAX_YEAR_RANGE_INVALID:
                   description: Tax year range invalid. A tax year range of one year is required.
                   value: *ref_14
@@ -13868,10 +14034,10 @@ paths:
                   value: *ref_32
                 FORMAT_COUNTRY_CODE:
                   description: The format of the supplied Country Code field is not valid.
-                  value: *ref_46
+                  value: *ref_44
                 RULE_COUNTRY_CODE:
                   description: Not a permitted ISO 3166-1 alpha-3 country code.
-                  value: *ref_48
+                  value: *ref_46
                 RULE_DUPLICATE_COUNTRY_CODE:
                   description: |
                     You cannot supply the same country code for multiple properties.
@@ -13882,13 +14048,13 @@ paths:
                 RULE_DUPLICATE_PROPERTY_ID:
                   description: |
                     You cannot supply the same property ID for multiple properties.
-                  value: &ref_63
+                  value: &ref_61
                     code: RULE_DUPLICATE_PROPERTY_ID
                     message: The property ID '8e8b8450-dc1b-4360-8109-7067337b42cb' is duplicated for multiple properties
                 RULE_PROPERTY_ID_MISMATCH:
                   description: |
                     The supplied property ID is not associated with the income source on record.
-                  value: &ref_64
+                  value: &ref_62
                     code: RULE_PROPERTY_ID_MISMATCH
                     message: The supplied property ID is not valid for this income source
                 RULE_INCORRECT_GOV_TEST_SCENARIO:
@@ -13896,32 +14062,32 @@ paths:
                   value: *ref_17
                 RULE_ADVANCE_SUBMISSION_REQUIRES_PERIOD_END_DATE:
                   description: To submit in advance, submission end date must be the end of the period.
-                  value: *ref_50
+                  value: *ref_48
                 RULE_SUBMISSION_END_DATE_CANNOT_MOVE_BACKWARDS:
                   description: Submission end date cannot be earlier than existing submission.
-                  value: *ref_51
+                  value: *ref_49
                 RULE_START_DATE_NOT_ALIGNED_WITH_REPORTING_TYPE:
                   description: |
                     Start date does not align with the reporting type: must start at either the 6th or the 1st of the month.
-                  value: *ref_52
+                  value: *ref_50
                 RULE_START_DATE_NOT_ALIGNED_TO_COMMENCEMENT_DATE:
                   description: Start date does not align with the commencement date.
-                  value: *ref_53
+                  value: *ref_51
                 RULE_END_DATE_NOT_ALIGNED_WITH_REPORTING_TYPE:
                   description: End date does not align wiih the reporting type.
-                  value: *ref_54
+                  value: *ref_52
                 RULE_MISSING_SUBMISSION_DATES:
                   description: Submission start/end date not provided.
-                  value: *ref_55
+                  value: *ref_53
                 RULE_START_AND_END_DATE_NOT_ALLOWED:
                   description: Start/end date not accepted for annual/latent submission.
-                  value: *ref_56
+                  value: *ref_54
                 RULE_OUTSIDE_AMENDMENT_WINDOW:
                   description: Request cannot be completed as you are outside the amendment window.
                   value: *ref_33
                 RULE_EARLY_DATA_SUBMISSION_NOT_ACCEPTED:
                   description: Cannot submit data more than 10 days before end of period.
-                  value: *ref_57
+                  value: *ref_55
         '403':
           description: Forbidden
           headers:
@@ -14058,7 +14224,7 @@ paths:
           in: query
           description: |
             A unique identifier for each foreign property.<strong> This parameter is only supported for tax years 2026-27 onwards.</strong>
-          schema: *ref_58
+          schema: *ref_56
           required: false
         - name: Accept
           in: header
@@ -14701,7 +14867,7 @@ paths:
                   value: *ref_13
                 FORMAT_PROPERTY_ID:
                   description: The format of the supplied property ID field is not valid.
-                  value: *ref_49
+                  value: *ref_47
                 RULE_TAX_YEAR_NOT_SUPPORTED:
                   description: |
                     The specified tax year is not supported. That is, the tax year specified is before the minimum tax year value.
@@ -14711,7 +14877,7 @@ paths:
                   value: *ref_14
                 RULE_TYPE_OF_BUSINESS_INCORRECT:
                   description: The supplied Business ID does not represent a foreign property business.
-                  value: *ref_45
+                  value: *ref_43
                 RULE_INCORRECT_GOV_TEST_SCENARIO:
                   description: The request did not match any available Sandbox data. Check that the supplied Gov-Test-Scenario is correct for this endpoint version. This error will only be returned in the Sandbox environment.
                   value: *ref_17
@@ -15493,16 +15659,16 @@ paths:
                   value: *ref_22
                 FORMAT_DATE:
                   description: The supplied date format is not valid.
-                  value: *ref_59
+                  value: *ref_57
                 FORMAT_STRING:
                   description: One or more strings have been added with the incorrect format.
-                  value: *ref_60
+                  value: *ref_58
                 FORMAT_COUNTRY_CODE:
                   description: The format of the supplied Country Code field is not valid.
-                  value: *ref_46
+                  value: *ref_44
                 FORMAT_PROPERTY_ID:
                   description: The format of the supplied property ID field is not valid.
-                  value: *ref_49
+                  value: *ref_47
                 RULE_INCORRECT_OR_EMPTY_BODY_SUBMITTED:
                   description: An empty or non-matching body was submitted.
                   value: *ref_23
@@ -15515,33 +15681,33 @@ paths:
                   value: *ref_15
                 RULE_TYPE_OF_BUSINESS_INCORRECT:
                   description: The supplied Business ID does not represent a foreign property business.
-                  value: *ref_45
+                  value: *ref_43
                 RULE_BOTH_ALLOWANCES_SUPPLIED:
                   description: |
                     Both allowances and property income allowance must not be present at the same time.
-                  value: *ref_61
+                  value: *ref_59
                 RULE_BUILDING_NAME_NUMBER:
                   description: One of building name or number must be supplied.
-                  value: *ref_62
+                  value: *ref_60
                 RULE_COUNTRY_CODE:
                   description: Not a permitted ISO 3166-1 alpha-3 country code.
-                  value: *ref_48
+                  value: *ref_46
                 RULE_DUPLICATE_COUNTRY_CODE:
                   description: |
                     The same countryCode cannot be supplied for multiple properties.
                     If there are multiple properties per country the adjustments and allowances should be the total across all properties.
-                  value: *ref_47
+                  value: *ref_45
                 RULE_DUPLICATE_PROPERTY_ID:
                   description: |
                     You cannot supply the same property ID for multiple properties.
-                  value: *ref_63
+                  value: *ref_61
                 RULE_PROPERTY_ID_MISMATCH:
                   description: |
                     The supplied property ID is not associated with the income source on record.
-                  value: *ref_64
+                  value: *ref_62
                 RULE_PROPERTY_INCOME_ALLOWANCE:
                   description: The propertyIncomeAllowance cannot be submitted if privateUseAdjustment is supplied.
-                  value: *ref_65
+                  value: *ref_63
                 RULE_INCORRECT_GOV_TEST_SCENARIO:
                   description: The request did not match any available Sandbox data. Check that the supplied Gov-Test-Scenario is correct for this endpoint version. This error will only be returned in the Sandbox environment.
                   value: *ref_17
@@ -15912,7 +16078,7 @@ paths:
             The minimum tax year is 2022-23. No gaps are allowed, for example, 2022-24 is not valid.
             (The minimum tax year in Sandbox is 2021-22.)        
             Maximum tax year supported is 2024-25.
-          schema: *ref_44
+          schema: *ref_42
           required: true
         - name: Accept
           in: header
@@ -16009,7 +16175,7 @@ paths:
                 example-response:
                   description: Default Example given any tax year
                   value:
-                    $ref: ./examples/property_period_summaries_list/def1/response.json
+                    $ref: ./examples/property_period_summaries_list/response.json
         '400':
           description: Bad request
           headers:
@@ -16184,7 +16350,7 @@ paths:
             The minimum tax year is 2026-27. No gaps are allowed, for example, 2026-28 is not valid.
 
             The foreign property must fall within the start and end dates of the associated foreign property income source, and the income source should not be ceased.
-          schema: &ref_66
+          schema: &ref_64
             type: string
             example: 2026-27
           required: true
@@ -16369,7 +16535,7 @@ paths:
                   value: *ref_12
                 FORMAT_PROPERTY_ID:
                   description: The format of the supplied property ID field is not valid.
-                  value: *ref_49
+                  value: *ref_47
                 RULE_TAX_YEAR_RANGE_INVALID:
                   description: Tax year range invalid. A tax year range of one year is required.
                   value: *ref_14
@@ -16495,7 +16661,7 @@ paths:
             The minimum tax year is 2026-27. No gaps are allowed, for example, 2026-28 is not valid.
 
             The foreign property must fall within the start and end dates of the associated foreign property income source, and the income source should not be ceased.
-          schema: *ref_66
+          schema: *ref_64
           required: true
         - name: Accept
           in: header
@@ -16669,22 +16835,22 @@ paths:
                   value: *ref_13
                 FORMAT_PROPERTY_NAME:
                   description: The format of the supplied property name is not valid.
-                  value: &ref_67
+                  value: &ref_65
                     code: FORMAT_PROPERTY_NAME
                     message: The provided property name is invalid
                 FORMAT_END_DATE:
                   description: The format of the supplied end date is not valid.
-                  value: &ref_68
+                  value: &ref_66
                     code: FORMAT_END_DATE
                     message: The provided end date is invalid
                 FORMAT_END_REASON:
                   description: The format of the supplied end reason is not valid.
-                  value: &ref_69
+                  value: &ref_67
                     code: FORMAT_END_REASON
                     message: The provided end reason is invalid
                 FORMAT_COUNTRY_CODE:
                   description: The format of the supplied Country Code field is not valid.
-                  value: *ref_46
+                  value: *ref_44
                 RULE_INCORRECT_OR_EMPTY_BODY_SUBMITTED:
                   description: An empty or non-matching body was submitted.
                   value: *ref_23
@@ -16698,35 +16864,35 @@ paths:
                   value: *ref_29
                 RULE_DUPLICATE_PROPERTY_NAME:
                   description: The foreign property name already exists for the same country.
-                  value: &ref_70
+                  value: &ref_68
                     code: RULE_DUPLICATE_PROPERTY_NAME
                     message: Foreign property name already exists for the same country
                 RULE_TAX_YEAR_BEFORE_BUSINESS_START:
                   description: The requested tax year is before the first tax year in which the Foreign Property business was reported.
-                  value: &ref_71
+                  value: &ref_69
                     code: RULE_TAX_YEAR_BEFORE_BUSINESS_START
                     message: Foreign property cannot be reported for a tax year before the first tax year of the business
                 RULE_END_DATE_BEFORE_TAX_YEAR_START:
                   description: The end date is before the start of the tax year.
-                  value: &ref_72
+                  value: &ref_70
                     code: RULE_END_DATE_BEFORE_TAX_YEAR_START
                     message: The end date is before the start of the tax year
                 RULE_END_DATE_AFTER_TAX_YEAR_END:
                   description: The end date is after the end of the tax year.
-                  value: &ref_73
+                  value: &ref_71
                     code: RULE_END_DATE_AFTER_TAX_YEAR_END
                     message: The end date is after the end of the tax year
                 RULE_COUNTRY_CODE:
                   description: Not a permitted ISO 3166-1 alpha-3 country code.
-                  value: *ref_48
+                  value: *ref_46
                 RULE_PROPERTY_BUSINESS_CEASED:
                   description: This foreign property business income source has ceased.
-                  value: &ref_74
+                  value: &ref_72
                     code: RULE_PROPERTY_BUSINESS_CEASED
                     message: Foreign property business income source has ceased
                 RULE_MISSING_END_DETAILS:
                   description: A foreign property with an end date must have an end reason, and a foreign property with an end reason must have an end date.
-                  value: &ref_75
+                  value: &ref_73
                     code: RULE_MISSING_END_DETAILS
                     message: End date and end reason must be supplied together
                 RULE_INCORRECT_GOV_TEST_SCENARIO:
@@ -16866,7 +17032,7 @@ paths:
             The minimum tax year is 2026-27. No gaps are allowed, for example, 2026-28 is not valid.
 
             The foreign property must fall within the start and end dates of the associated foreign property income source, and the income source should not be ceased.
-          schema: *ref_66
+          schema: *ref_64
           required: true
         - name: Accept
           in: header
@@ -17010,19 +17176,19 @@ paths:
                   value: *ref_11
                 FORMAT_PROPERTY_ID:
                   description: The format of the supplied property ID field is not valid.
-                  value: *ref_49
+                  value: *ref_47
                 FORMAT_TAX_YEAR:
                   description: The format of the supplied taxYear value is not valid.
                   value: *ref_13
                 FORMAT_PROPERTY_NAME:
                   description: The format of the supplied property name is not valid.
-                  value: *ref_67
+                  value: *ref_65
                 FORMAT_END_DATE:
                   description: The format of the supplied end date is not valid.
-                  value: *ref_68
+                  value: *ref_66
                 FORMAT_END_REASON:
                   description: The format of the supplied end reason is not valid.
-                  value: *ref_69
+                  value: *ref_67
                 RULE_INCORRECT_OR_EMPTY_BODY_SUBMITTED:
                   description: An empty or non-matching body was submitted.
                   value: *ref_23
@@ -17036,22 +17202,22 @@ paths:
                   value: *ref_29
                 RULE_DUPLICATE_PROPERTY_NAME:
                   description: The foreign property name already exists for the same country.
-                  value: *ref_70
+                  value: *ref_68
                 RULE_TAX_YEAR_BEFORE_BUSINESS_START:
                   description: The requested tax year is before the first tax year in which the Foreign Property business was reported.
-                  value: *ref_71
+                  value: *ref_69
                 RULE_END_DATE_BEFORE_TAX_YEAR_START:
                   description: The end date is before the start of the tax year.
-                  value: *ref_72
+                  value: *ref_70
                 RULE_END_DATE_AFTER_TAX_YEAR_END:
                   description: The end date is after the end of the tax year.
-                  value: *ref_73
+                  value: *ref_71
                 RULE_PROPERTY_BUSINESS_CEASED:
                   description: This foreign property business income source has ceased.
-                  value: *ref_74
+                  value: *ref_72
                 RULE_MISSING_END_DETAILS:
                   description: A foreign property with an end date must have an end reason, and a foreign property with an end reason must have an end date.
-                  value: *ref_75
+                  value: *ref_73
                 RULE_INCORRECT_GOV_TEST_SCENARIO:
                   description: The request did not match any available Sandbox data. Check that the supplied Gov-Test-Scenario is correct for this endpoint version. This error will only be returned in the Sandbox environment.
                   value: *ref_17
