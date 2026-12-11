@@ -42,12 +42,10 @@ requestBody:
       examples:
         full-expense-request:
           description: Full Expenses request given any tax year
-          value:
-            $ref: './examples/historic_uk_fhl_period_summary_create/request.json'
+          externalValue: './examples/historic_uk_fhl_period_summary_create/request.json'
         consolidated-expense-request:
           description: Consolidated Expenses request given any tax year
-          value:
-            $ref: './examples/historic_uk_fhl_period_summary_create/consolidated_request.json'
+          externalValue: './examples/historic_uk_fhl_period_summary_create/consolidated_request.json'
 
 responses:
   "201":
@@ -68,8 +66,7 @@ responses:
         examples:
           example-response:
             description: Example Response
-            value:
-              $ref: './examples/historic_uk_fhl_period_summary_create/response.json'
+            externalValue: './examples/historic_uk_fhl_period_summary_create/response.json'
   "400":
     description: Bad request
     headers:
